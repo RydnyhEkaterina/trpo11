@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\models\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\models\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\models\\folderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\models\\folderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\models\\ifilesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\models\\ifilesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\models\\scanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\models\\scanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\services\\directoryscanfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\services\\directoryscanfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|c:\\users\\rudni\\source\\repos\\filecatalog\\filecatalog\\filecatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D6AB492-65B8-4E71-B941-1EBAE851ADAE}|FileCatalog\\FileCatalog.csproj|solutionrelative:filecatalog\\filecatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScanResult.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\ScanResult.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\Models\\ScanResult.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\ScanResult.cs*",
+              "RelativeToolTip": "FileCatalog\\Models\\ScanResult.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:33:52.919Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IFileSystemItem.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\IFileSystemItem.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\Models\\IFileSystemItem.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\IFileSystemItem.cs*",
+              "RelativeToolTip": "FileCatalog\\Models\\IFileSystemItem.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:33:19.991Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FolderItem.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\FolderItem.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\Models\\FolderItem.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\FolderItem.cs*",
+              "RelativeToolTip": "FileCatalog\\Models\\FolderItem.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:33:41.19Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileItem.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\FileItem.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\Models\\FileItem.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Models\\FileItem.cs*",
+              "RelativeToolTip": "FileCatalog\\Models\\FileItem.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:33:27.249Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "FileCatalog\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:32:31.755Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FileCatalog\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\MainWindow.xaml*",
+              "RelativeToolTip": "FileCatalog\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T07:32:35.947Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DirectoryScanFacade.cs",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Services\\DirectoryScanFacade.cs",
+              "RelativeDocumentMoniker": "FileCatalog\\Services\\DirectoryScanFacade.cs",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\Services\\DirectoryScanFacade.cs*",
+              "RelativeToolTip": "FileCatalog\\Services\\DirectoryScanFacade.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:29.89Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileCatalog",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\FileCatalog.csproj",
+              "RelativeDocumentMoniker": "FileCatalog\\FileCatalog.csproj",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\FileCatalog\\FileCatalog\\FileCatalog.csproj*",
+              "RelativeToolTip": "FileCatalog\\FileCatalog.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T07:33:58.828Z",
+              "EditorCaption": "",
+              "OwnerCaption": "FileCatalog"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
